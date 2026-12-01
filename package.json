@@ -1,4 +1,5 @@
 {
+  "type": "module",
   "name": "3d-img-viewer",
   "version": "1.0.0",
   "scripts": {

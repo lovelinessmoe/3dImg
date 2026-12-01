@@ -1,0 +1,15 @@
+export const scenes = [
+    { name: 'Home', img: 'https://oss.ashes.vip/Home_temp.jpg' },
+    { name: 'Home（新）', img: 'https://oss.ashes.vip/HOME_TEMP_NEW.jpg' },
+    { name: '北京公园', img: 'https://oss.ashes.vip/AGC_20230405_153706611.PHOTOSPHERE.jpg' },
+    { name: '学校操场', img: 'https://oss.ashes.vip/AGC_20230616_182518030.PHOTOSPHERE.jpg' },
+    { name: '蒙古王城', img: 'https://oss.ashes.vip/mmexport1688562365530.jpg' },
+    { name: '绿山水', img: 'https://oss.ashes.vip/3d/PANO_20210718_104351_BurialYes.jpg' },
+    { name: '冰上', img: 'https://oss.ashes.vip/3d/AGC_20240210_150835749.PHOTOSPHERE.jpg' },
+    { name: '草原风车', img: 'https://oss.ashes.vip/3d/PXL_20220717_075447164.PHOTOSPHERE.jpg' },
+    { name: '青软', img: 'https://oss.ashes.vip/3d/PXL_20220901_205256431.PHOTOSPHERE.jpg' },
+    { name: '颐和园', img: 'https://oss.ashes.vip/3d/AGC_20230603_094214382.PHOTOSPHERE.jpg' },
+    { name: '香山', img: 'https://oss.ashes.vip/3d/PXL_20261109_114255882.PHOTOSPHERE.jpg' },
+    { name: '未命名', img: 'https://oss.ashes.vip/3d/PXL_20261109_120135110.PHOTOSPHERE.jpg' },
+    { name: '示例', img: 'https://oss.ashes.vip/PXL_20220601_085820493.PHOTOSPHERE.jpg' },
+]
