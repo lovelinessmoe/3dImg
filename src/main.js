@@ -8,7 +8,11 @@ let viewer = null
 
 function destroyViewer() {
     if (viewer) {
-        viewer.destroy()
+        try {
+            viewer.destroy()
+        } catch (e) {
+            // destroy 在加载中途被调用可能 reject（photo-sphere-viewer#1632），忽略
+        }
         viewer = null
     }
 }
@@ -18,7 +22,6 @@ function showViewer(img) {
     document.getElementById('menu').hidden = true
     viewer = new Viewer({
         container: document.getElementById('viewer'),
-        panorama: img,
         touchmoveTwoFingers: false,
         defaultZoomLvl: 50,
         plugins: [
@@ -32,6 +35,9 @@ function showViewer(img) {
             'gyroscope',
             'fullscreen',
         ],
+    })
+    viewer.setPanorama(img).catch(() => {
+        // 加载失败时 PSV 已显示错误提示，这里吞掉异常避免 uncaught exception
     })
 }
 
