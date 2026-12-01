@@ -11,7 +11,7 @@ function destroyViewer() {
         try {
             viewer.destroy()
         } catch (e) {
-            // destroy 在加载中途被调用可能 reject（photo-sphere-viewer#1632），忽略
+            // destroy 在加载中途被调用存在 abort 竞态（PSV 5.14.1 源码证实），防御性忽略
         }
         viewer = null
     }
